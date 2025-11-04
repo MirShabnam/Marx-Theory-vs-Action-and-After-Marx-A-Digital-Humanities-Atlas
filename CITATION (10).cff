@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite it.
+title: Marx: Theory vs Action — and After Marx: A Digital Humanities Atlas
+authors:
+  - name: Eprene
+version: "1.0.0"
+date-released: "2025-11-01"
+license: MIT
+repository-code: https://github.com/your-username/Marx-Theory-vs-Action-DH-Atlas
